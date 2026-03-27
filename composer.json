@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/workforce-management-call-center",
+    "description": "Workforce Management for Call Centers: Erlang C, Schedule Adherence, and the Forecasting Math That Keeps You Staffed",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "workforce",
+        "management",
+        "call",
+        "center"
+    ],
+    "homepage": "https://vicistack.com/blog/workforce-management-call-center/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\WorkforceManagementCallCenter\\": "src/"
+        }
+    }
+}
